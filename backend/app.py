@@ -28,12 +28,12 @@ def profile():
                 "demo": "https://movieflix-movie-recommender.streamlit.app/"
             },
             {
-                "title": "SMS Spam Classifier",
-                "description": "A machine learning model that classifies sms as spam or legitimate (ham) based on their content, It uses NLP techniques such as text clustering tokenization , and TF-IDF vectorization, the trains classifiers such as Naive Bayes and Logistic Regression, evaluated on prediction, recall, and F1 score.",
+                "title": "Spam Classifier",
+                "description": "A machine learning model that classifies sms or email as spam or legitimate (ham) based on their content, It uses NLP techniques such as text clustering tokenization , and TF-IDF vectorization, the trains classifiers such as Naive Bayes and Logistic Regression, evaluated on prediction, recall, and F1 score.",
                 "status": "Completed",
                 "tech": ["Machine Learning","NLP","Scikit-learn"],
-                "github": "https://github.com/SnehaPandit10/spam-classifier",
-                "demo": "https://sms-spam-classify-er.streamlit.app/"
+                "github": "https://github.com/SnehaPandit10/spam-classify",
+                "demo": "https://spam-classify-i.streamlit.app/"
             }
         ],
 
