@@ -9,7 +9,7 @@ CORS(app)
 def profile():
     return jsonify({
         "name": "Sneha Pandit",
-        "profession": "Software Developer | Dancer",
+        "profession": "Developer | Dancer",
         "intro": "I build web applications, move to music, and train hard. Right now I'm learning to build AI-powered products.",
         "currently": "Learning to build AI projects",
 
